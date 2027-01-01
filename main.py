@@ -246,7 +246,7 @@ def render_video(clip_paths, audio_path, srt_path, output_path):
         check=True
     )
 
-  if os.path.exists(srt_path) and os.path.getsize(srt_path) > 0:
+  if    os.path.exists(srt_path) and os.path.getsize(srt_path) > 0:
         srt_escaped = os.path.abspath(srt_path).replace("\\", "/").replace(":", "\\:")
         style = "FontName=DejaVu Sans,FontSize=18,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=3,Alignment=2,MarginV=120"
         subprocess.run([
