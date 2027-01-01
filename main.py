@@ -168,17 +168,18 @@ Return ONLY valid JSON matching this schema:
 
 # ---------------- STEP 3: VOICEOVER & SUBTITLES ----------------
 async def create_voiceover(text, audio_path, srt_path):
-    communicate = edge_tts.Communicate(text, VOICE)
+    communicate = edge_tts.Communicate(text, VOICE, boundary="WordBoundary")
     submaker = edge_tts.SubMaker()
     with open(audio_path, "wb") as f:
         async for chunk in communicate.stream():
             if chunk["type"] == "audio":
                 f.write(chunk["data"])
-            elif chunk["type"] == "WordBoundary":
+            elif chunk["type"] in ("WordBoundary", "SentenceBoundary"):
                 submaker.feed(chunk)
-    with open(srt_path, "w", encoding="utf-8") as f:
-        f.write(submaker.get_srt())
 
+    srt_content = submaker.get_srt().strip()
+    with open(srt_path, "w", encoding="utf-8") as f:
+        f.write(srt_content)
 
 # ---------------- STEP 4: FETCH STOCK CLIPS (PIXABAY) ----------------
 def download_pixabay_clips(queries, count=5):
@@ -245,7 +246,7 @@ def render_video(clip_paths, audio_path, srt_path, output_path):
         check=True
     )
 
-    srt_escaped = os.path.abspath(srt_path).replace("\\", "/").replace(":", "\\:")
+  srt_escaped = os.path.abspath(srt_path).replace("\\", "/").replace(":", "\\:")
     style = "FontName=DejaVu Sans,FontSize=18,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=3,Alignment=2,MarginV=120"
 
     subprocess.run([
