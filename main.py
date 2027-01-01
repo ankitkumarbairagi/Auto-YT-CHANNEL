@@ -246,15 +246,21 @@ def render_video(clip_paths, audio_path, srt_path, output_path):
         check=True
     )
 
-  srt_escaped = os.path.abspath(srt_path).replace("\\", "/").replace(":", "\\:")
-    style = "FontName=DejaVu Sans,FontSize=18,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=3,Alignment=2,MarginV=120"
-
-    subprocess.run([
-        "ffmpeg", "-y", "-i", merged_video, "-i", audio_path,
-        "-vf", f"subtitles='{srt_escaped}':force_style='{style}'",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
-        "-c:a", "aac", "-b:a", "192k", "-shortest", output_path
-    ], check=True)
+  if os.path.exists(srt_path) and os.path.getsize(srt_path) > 0:
+        srt_escaped = os.path.abspath(srt_path).replace("\\", "/").replace(":", "\\:")
+        style = "FontName=DejaVu Sans,FontSize=18,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=3,Alignment=2,MarginV=120"
+        subprocess.run([
+            "ffmpeg", "-y", "-i", merged_video, "-i", audio_path,
+            "-vf", f"subtitles='{srt_escaped}':force_style='{style}'",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+            "-c:a", "aac", "-b:a", "192k", "-shortest", output_path
+        ], check=True)
+    else:
+        print("Warning: subs.srt is empty, rendering without burned-in captions.")
+        subprocess.run([
+            "ffmpeg", "-y", "-i", merged_video, "-i", audio_path,
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", output_path
+        ], check=True)
 
 
 # ---------------- STEP 6: THUMBNAIL (PILLOW) ----------------
