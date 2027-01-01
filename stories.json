@@ -7,10 +7,24 @@
     "video_id": "i7dGCb_V6AI",
     "created_at": "2027-01-01T14:48:56.157924+00:00",
     "views_threshold": 5000,
-    "last_views": 0,
+    "last_views": 10,
     "status": "watching",
     "story_bible": "Protagonist narrator uncovering digital anomalies in pop culture. Dark, suspenseful, investigative tone. Settings transition from modern luxury homes to digital archives. Visual style features moody lighting, retro film grain, and high-contrast forensic zoom effects.",
     "last_script_summary": "Millie Bobby Brown quickly deleted a wholesome family photo after fans noticed an eerie reflection on her mantle. Zooming in revealed an unrecognizable figure standing in the room wearing an ominous, retired set piece.",
     "next_hook": "Wait until you see whose face appeared once the blurred silhouette was finally enhanced."
+  },
+  {
+    "series_id": "caeae02f",
+    "title": "The Playoff Conspiracy",
+    "part": 1,
+    "max_parts": 4,
+    "video_id": "N8A09Hdn1wk",
+    "created_at": "2027-01-01T21:13:07.052495+00:00",
+    "views_threshold": 5000,
+    "last_views": 0,
+    "status": "watching",
+    "story_bible": "Tone: Dark investigative thriller, cinematic and urgent. Setting: Modern data rooms, shadow-filled committee boardrooms, and packed electric football stadiums. Narrator: Sharp, analytical investigative whistleblower. Visual style: High contrast, cool tech blue hues paired with vibrant stadium lights.",
+    "last_script_summary": "A data analyst discovers a secret algorithmic rule designed to eject an undefeated powerhouse from the College Football Playoff bracket. Moments after contacting an insider, his files are wiped clean and he receives a threatening call.",
+    "next_hook": "Wait until you hear the exact team marked for elimination and the secret corporate deal orchestrating it."
   }
 ]
