@@ -181,6 +181,7 @@ async def create_voiceover(text, audio_path, srt_path):
     with open(srt_path, "w", encoding="utf-8") as f:
         f.write(srt_content)
 
+
 # ---------------- STEP 4: FETCH STOCK CLIPS (PIXABAY) ----------------
 def download_pixabay_clips(queries, count=5):
     api_key = os.environ["PIXABAY_API_KEY"]
@@ -246,7 +247,7 @@ def render_video(clip_paths, audio_path, srt_path, output_path):
         check=True
     )
 
-  if    os.path.exists(srt_path) and os.path.getsize(srt_path) > 0:
+    if os.path.exists(srt_path) and os.path.getsize(srt_path) > 0:
         srt_escaped = os.path.abspath(srt_path).replace("\\", "/").replace(":", "\\:")
         style = "FontName=DejaVu Sans,FontSize=18,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,Outline=3,Alignment=2,MarginV=120"
         subprocess.run([
