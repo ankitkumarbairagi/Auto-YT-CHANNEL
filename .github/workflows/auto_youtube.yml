@@ -39,7 +39,7 @@ jobs:
           VIEWS_THRESHOLD: "5000"
           MAX_WATCH_DAYS: "5"
           MAX_PARTS: "4"
-          PRIVACY_STATUS: "private" # Switch to "public" after checking first videos
+          PRIVACY_STATUS: "public" # Switch to "public" after checking first videos
         run: python main.py
 
       - name: Commit updated story & topic state
