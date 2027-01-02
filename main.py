@@ -87,7 +87,7 @@ def check_stories_for_sequel(youtube, stories):
 
 # ---------------- STEP 1: TREND SEARCH ----------------
 def fetch_trending_topic(used_topics):
-    url = "https://trends.google.com/trending/rss?geo=US"
+    url = "https://trends.google.com/trending/rss?geo=IN"
     try:
         r = requests.get(url, timeout=15)
         root = ET.fromstring(r.content)
