@@ -20,7 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 VIEWS_THRESHOLD = int(os.getenv("VIEWS_THRESHOLD", "5000"))
 MAX_WATCH_DAYS = int(os.getenv("MAX_WATCH_DAYS", "5"))
 MAX_PARTS = int(os.getenv("MAX_PARTS", "4"))
-PRIVACY_STATUS = os.getenv("PRIVACY_STATUS", "private")  # Change to "public" after testing
+PRIVACY_STATUS = os.getenv("PRIVACY_STATUS", "public")  # Change to "public" after testing
 GEMINI_MODEL = "gemini-3.8-flash"
 VOICE = "en-US-ChristopherNeural"
 STORIES_FILE = "stories.json"
