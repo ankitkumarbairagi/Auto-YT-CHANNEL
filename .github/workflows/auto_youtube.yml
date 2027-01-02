@@ -2,8 +2,10 @@ name: Automated Faceless YouTube Channel
 
 on:
   schedule:
-    # Runs once every day at 14:00 UTC (7:30 PM IST)
-    - cron: "0 14 * * *"
+    # 1:00 PM IST (Lunch) = 07:30 UTC
+    - cron: "30 7 * * *"
+    # 7:00 PM IST (Evening Peak) = 13:30 UTC
+    - cron: "30 13 * * *"
   workflow_dispatch: # Allows manual one-click testing
 
 permissions:
