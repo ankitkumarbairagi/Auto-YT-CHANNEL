@@ -7,7 +7,7 @@
     "video_id": "i7dGCb_V6AI",
     "created_at": "2027-01-01T14:48:56.157924+00:00",
     "views_threshold": 5000,
-    "last_views": 14,
+    "last_views": 12,
     "status": "watching",
     "story_bible": "Protagonist narrator uncovering digital anomalies in pop culture. Dark, suspenseful, investigative tone. Settings transition from modern luxury homes to digital archives. Visual style features moody lighting, retro film grain, and high-contrast forensic zoom effects.",
     "last_script_summary": "Millie Bobby Brown quickly deleted a wholesome family photo after fans noticed an eerie reflection on her mantle. Zooming in revealed an unrecognizable figure standing in the room wearing an ominous, retired set piece.",
@@ -21,7 +21,7 @@
     "video_id": "N8A09Hdn1wk",
     "created_at": "2027-01-01T21:13:07.052495+00:00",
     "views_threshold": 5000,
-    "last_views": 0,
+    "last_views": 5,
     "status": "watching",
     "story_bible": "Tone: Dark investigative thriller, cinematic and urgent. Setting: Modern data rooms, shadow-filled committee boardrooms, and packed electric football stadiums. Narrator: Sharp, analytical investigative whistleblower. Visual style: High contrast, cool tech blue hues paired with vibrant stadium lights.",
     "last_script_summary": "A data analyst discovers a secret algorithmic rule designed to eject an undefeated powerhouse from the College Football Playoff bracket. Moments after contacting an insider, his files are wiped clean and he receives a threatening call.",
@@ -35,10 +35,24 @@
     "video_id": "QE3pKlwevCA",
     "created_at": "2027-01-02T06:24:13.270108+00:00",
     "views_threshold": 5000,
-    "last_views": 0,
+    "last_views": 1,
     "status": "watching",
     "story_bible": "Protagonist: Hayden Christensen, an overwhelmed artist caught between massive pop-culture fame and intense public scrutiny. Tone: Melancholic, investigative, and suspenseful. Setting: Glitzy early-2000s Hollywood red carpets contrasting with isolated Canadian farmland. Visual Style: Chiaroscuro lighting, subtle film grain, fast paparazzi camera flashes blending into slow, moody nature landscapes.",
     "last_script_summary": "Hayden Christensen achieved instant global fame playing Anakin Skywalker but faced intense media cruelty. At the peak of his career, he abruptly abandoned Hollywood for a remote farm, driven by a secret warning from George Lucas.",
     "next_hook": "What chilling truth did George Lucas whisper that convinced Hayden to throw away his movie career?"
+  },
+  {
+    "series_id": "c47e262b",
+    "title": "P-Valley Confidential",
+    "part": 1,
+    "max_parts": 4,
+    "video_id": "L5RAuU9kmaA",
+    "created_at": "2027-01-02T06:41:26.858778+00:00",
+    "views_threshold": 5000,
+    "last_views": 0,
+    "status": "watching",
+    "story_bible": "Investigative documentary tone exploring behind-the-scenes controversies, script alterations, and production delays of urban television dramas. Visuals feature moody neon lighting, noir-style production studios, high-contrast dark aesthetics, and rapid cinematic reveals.",
+    "last_script_summary": "Part 1 breaks down the unusual discrepancy between the expected ten-episode season and rumored cuts down to seven episodes. It reveals that filming was halted over a single controversial episode that network executives attempted to bury.",
+    "next_hook": "Wait until you hear what character was allegedly killed off in that deleted fifth episode."
   }
 ]
